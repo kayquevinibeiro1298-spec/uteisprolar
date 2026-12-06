@@ -1,0 +1,13 @@
+/* Produtos da página "Úteis pro Lar". Para trocar preço/link/foto, edite aqui (e products.json).
+   cats: presentes | cozinha | organizacao | tech   ·  nota/vendidos só quando o Mercado Livre mostra. */
+window.PRODUTOS = [
+  { id:1, nome:"Kit 4 capas de Natal para cadeira, spandex vermelho", beneficio:"Ajusta nas cadeiras e deixa a mesa da ceia com cara de Natal.", preco:47.40, nota:"4,6", vendidos:"+100", selo:"Clima de Natal", cats:["presentes"], foto:"img/p1.webp", link:"https://meli.la/1RrptNe" },
+  { id:2, nome:"Luminária 3D lua cheia com LED", beneficio:"Abajur e luz noturna que vira decoração e presente.", preco:27.62, nota:null, vendidos:"+100", selo:"Mais vendido", cats:["presentes"], foto:"img/p2.webp", link:"https://meli.la/2NCNKBx" },
+  { id:3, nome:"Toalha de banho banhão gigante, algodão", beneficio:"Grande, macia e daquelas que todo mundo gosta de ganhar.", preco:37.84, nota:"4,7", vendidos:"+10 mil", selo:"Presente até R$ 50", cats:["presentes"], foto:"img/p3.webp", link:"https://meli.la/2T2G3QQ" },
+  { id:4, nome:"Guarda-chuva abre e fecha automático, reforçado", beneficio:"Abre e fecha com um botão e aguenta o vento.", preco:39.90, nota:"4,7", vendidos:"+50 mil", selo:"Amigo secreto", cats:["presentes"], foto:"img/p4.webp", link:"https://meli.la/1yFM8T6" },
+  { id:5, nome:"Kit 2 colmeias organizadoras, 24 divisórias", beneficio:"Meias e roupas íntimas cada uma no seu lugar na gaveta.", preco:30.89, nota:"4,9", vendidos:"+10 mil", selo:"Presente até R$ 50", cats:["organizacao"], foto:"img/p5.webp", link:"https://meli.la/1NasS87" },
+  { id:6, nome:"Kit 12 potes herméticos 500 ml, tampa de rosca", beneficio:"Livres de BPA, para guardar as sobras do Natal.", preco:39.90, nota:"4,8", vendidos:"+1000", selo:"Presente até R$ 50", cats:["cozinha","organizacao"], foto:"img/p6.webp", link:"https://meli.la/1PcqB1e" },
+  { id:7, nome:"Fone de ouvido Bluetooth 5.0 TWS com microfone", beneficio:"Sem fio, com microfone, ótimo para presentear.", preco:42.99, nota:"4,8", vendidos:"+1000", selo:"Presente até R$ 50", cats:["tech","presentes"], foto:"img/p7.webp", link:"https://meli.la/2coUBua" },
+  { id:8, nome:"Cortina de pia de cozinha, PVC impermeável antimofo", beneficio:"Cobre a pia inteira (2,80 x 0,80 m) e aguenta a umidade.", preco:39.90, nota:"4,7", vendidos:"+10 mil", selo:"Cozinha nova", cats:["cozinha"], foto:"img/p8.webp", link:"https://meli.la/28CmKYz" },
+  { id:9, nome:"Suporte magnético de celular para carro", beneficio:"Fixa o celular no painel com ímã, ótimo na estrada.", preco:19.99, nota:"4,5", vendidos:"+1000", selo:"O mais em conta", cats:["tech"], foto:"img/p9.webp", link:"https://meli.la/2RAB1ay" }
+];

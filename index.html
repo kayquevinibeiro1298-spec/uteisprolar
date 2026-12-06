@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Úteis pro Lar · Presentes úteis de Natal 2026</title>
+<meta name="description" content="Achadinhos para o Natal 2026: presentes úteis e utilidades para casa, escolhidos a dedo no Mercado Livre. Preços a partir de R$ 19,99.">
+<meta name="theme-color" content="#2a0a0c">
+<meta property="og:title" content="Úteis pro Lar · Presentes úteis de Natal">
+<meta property="og:description" content="9 achadinhos para presentear e para a casa, todos até R$ 50.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/og.jpg">
+<link rel="preload" as="image" href="img/hero-ini.webp" fetchpriority="high">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<canvas id="neve" aria-hidden="true"></canvas>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#hero" aria-label="Úteis pro Lar"><span class="marca__estrela">✦</span> Úteis pro Lar</a>
+  <a class="topo__ig" id="topo-ig" href="#" target="_blank" rel="noopener" hidden></a>
+</header>
+
+<main>
+<!-- HERO: vídeo comandado pela rolagem -->
+<section class="hero" id="hero" aria-label="Abertura">
+  <div class="hero__pin">
+    <div class="palco" role="img" aria-label="Sala aconchegante de Natal: presentes embrulhados se abrem diante da árvore iluminada e revelam utilidades para a casa">
+      <img class="palco__poster" src="img/hero-ini.webp" alt="" width="480" height="854" fetchpriority="high" decoding="async">
+      <canvas class="palco__canvas" id="heroCanvas"></canvas>
+      <div class="palco__veu"></div>
+    </div>
+    <div class="hero__texto">
+      <p class="eyebrow">Natal 2026 · presentes úteis</p>
+      <h1 class="hero__titulo">
+        <span class="frase is-on">Presente bom <em>não precisa ser caro</em>.</span>
+        <span class="frase">Abra o embrulho, <em>a casa agradece</em>.</span>
+        <span class="frase">Achadinhos <em>até R$ 50</em> para todo mundo.</span>
+      </h1>
+      <a href="#achados" class="btn btn--ouro">Ver os achadinhos <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="hero__rodape" aria-hidden="true">
+      <div class="hero__scroll"><span>role devagar</span><i></i></div>
+      <div class="hero__passos"><b class="on"></b><b></b><b></b></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOLHA: intro + produtos -->
+<section class="folha" id="achados">
+  <div class="faixa" aria-hidden="true"><span>presentes úteis</span><i>✦</i><span>utilidades para casa</span><i>✦</i><span>Natal 2026</span><i>✦</i><span>presentes úteis</span><i>✦</i><span>utilidades para casa</span><i>✦</i><span>Natal 2026</span><i>✦</i></div>
+
+  <div class="intro">
+    <p class="eyebrow eyebrow--escuro">Seleção do Natal</p>
+    <h2 class="split">Nove achadinhos que <em>valem o embrulho</em></h2>
+    <p class="intro__txt reveal">Escolhidos a dedo no Mercado Livre: presentes úteis para o amigo secreto e utilidades que deixam a casa pronta para as festas. Toque no que gostou e veja o anúncio.</p>
+  </div>
+
+  <nav class="filtros" aria-label="Categorias">
+    <button class="chip is-on" data-cat="todos" type="button">Todos</button>
+    <button class="chip" data-cat="presentes" type="button">Presentes</button>
+    <button class="chip" data-cat="cozinha" type="button">Cozinha</button>
+    <button class="chip" data-cat="organizacao" type="button">Organização</button>
+    <button class="chip" data-cat="tech" type="button">Carro &amp; Tech</button>
+  </nav>
+
+  <div class="grade" id="grade" aria-live="polite"></div>
+  <p class="grade__vazio" id="vazio" hidden>Nada por aqui ainda. Volte em “Todos”.</p>
+  <p class="aviso-preco">Os preços são os que o Mercado Livre mostrava ao montar esta página e <strong>podem variar</strong>. Confira sempre no anúncio.</p>
+
+  <section class="fecho">
+    <h2 class="split">Seu Natal mais útil começa <em>aqui</em></h2>
+    <p class="reveal" id="fecho-txt">Novos achadinhos toda semana. Volte aqui para conferir.</p>
+    <a class="btn btn--ouro reveal" id="fecho-ig" href="#" target="_blank" rel="noopener" hidden>Seguir no Instagram</a>
+  </section>
+</section>
+</main>
+
+<footer class="rodape">
+  <p class="rodape__aviso"><strong>Como afiliado, posso ganhar comissão pelas compras, sem custo extra pra você.</strong></p>
+  <p>Os links levam ao Mercado Livre. Preço, estoque e condições são do anúncio e podem variar. As fotos são as do próprio anúncio.</p>
+  <p id="rodape-linha"><span id="rodape-ig" hidden></span>Úteis pro Lar · Marialva-PR</p>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="products.js"></script>
+<script src="config.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
